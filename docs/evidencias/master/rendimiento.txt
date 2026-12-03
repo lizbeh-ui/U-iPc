@@ -1,0 +1,10 @@
+U-iPC Master: recorrido automático, después de 3 s de calentamiento
+Frames=2075
+DurationSeconds=15.08
+AverageFPS=137.57
+WorstFrameMs=576.41
+UnityAllocatedPeakMiB=107.09
+Resolution=1440x900
+GPU=NVIDIA GeForce RTX 3050 Laptop GPU
+Unity=6000.0.37f1
+Scope=Short automated campaign; not a hardware minimum or long-session benchmark.
